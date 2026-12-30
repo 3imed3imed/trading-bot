@@ -1,17 +1,17 @@
 {
   "schema_version": "1.1.0",
-  "run_id": "52446960525",
-  "generated_at": "2026-12-29T04:13:33.833591+00:00",
-  "code_commit": "c2ff3c99d30ec3baa30a74afa5fa90c7350067b5",
+  "run_id": "52664855541",
+  "generated_at": "2026-12-30T02:42:05.454829+00:00",
+  "code_commit": "04486f82d09238d148d5902c92147760e7f71a65",
   "policy_hash": "4fa1b63b8f4b34b5a689fcec7e6d6f218b16dc74a89221a9f443a5f91a871077",
   "status": "REJECTED",
   "live_execution_enabled": false,
-  "universe_rows_current": 6491,
+  "universe_rows_current": 6486,
   "recent_target_filings": 0,
   "latest_ftd_rows": 0,
   "sub5_ftd_reference_rows": 0,
-  "universe_additions": 8,
-  "universe_removals": 10,
+  "universe_additions": 1,
+  "universe_removals": 6,
   "paper_performance": {
     "status": "INSUFFICIENT_OR_UNPROVEN",
     "trade_count": 0,
@@ -36,18 +36,18 @@
       "status": "PASS",
       "reason": "Authoritative current listing snapshot collected",
       "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
-      "content_hash": "a28435b5aab1166ff5565136ec17dc425ee5b02a7aca13ecd59d1c2b70d69e6c",
-      "observed_at": "2026-12-29T04:13:19.318366+00:00",
-      "rows": 5580
+      "content_hash": "d629f1778a64f0bc44b8fc0462dcf8c96b6d5f22df29882de794991f3a445da9",
+      "observed_at": "2026-12-30T02:41:49.952658+00:00",
+      "rows": 5577
     },
     {
       "stage": "universe_current_snapshot",
       "status": "PASS",
       "reason": "Authoritative current listing snapshot collected",
       "source": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt",
-      "content_hash": "5c3ca214423c208687608a5cc128e03c6229d511cca280926357c2aa5e1597e3",
-      "observed_at": "2026-12-29T04:13:19.318366+00:00",
-      "rows": 7719
+      "content_hash": "8ecdf041adb311538414ac07c64e5ec725919434aaca2023bd4ea1608a98a8ee",
+      "observed_at": "2026-12-30T02:41:49.952658+00:00",
+      "rows": 7718
     },
     {
       "stage": "point_in_time_universe",
@@ -70,7 +70,7 @@
     {
       "stage": "prospective_universe_changes",
       "status": "PASS",
-      "reason": "Compared snapshots: 8 additions and 10 removals",
+      "reason": "Compared snapshots: 1 additions and 6 removals",
       "source": null,
       "content_hash": null,
       "observed_at": null,
@@ -82,7 +82,7 @@
       "reason": "Collection error: HTTPError",
       "source": "https://www.sec.gov/files/company_tickers.json",
       "content_hash": null,
-      "observed_at": "2026-12-29T04:13:29.701225+00:00",
+      "observed_at": "2026-12-30T02:42:01.102188+00:00",
       "rows": null
     },
     {
@@ -91,7 +91,7 @@
       "reason": "Collection error: HTTPError",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&output=atom&count=100",
       "content_hash": null,
-      "observed_at": "2026-12-29T04:13:21.379486+00:00",
+      "observed_at": "2026-12-30T02:41:52.211594+00:00",
       "rows": null
     },
     {
@@ -100,7 +100,7 @@
       "reason": "Collection error: HTTPError",
       "source": "https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data",
       "content_hash": null,
-      "observed_at": "2026-12-29T04:13:25.662600+00:00",
+      "observed_at": "2026-12-30T02:41:56.649002+00:00",
       "rows": null
     },
     {
